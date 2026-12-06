@@ -15,6 +15,8 @@
 
 </div>
 
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+
 <img src="https://capsule-render.vercel.app/api?type=rect&color=C51F3A&height=3&section=header" width="100%"/>
 
 ## 📌 About Me
@@ -63,24 +65,33 @@
 <img src="https://img.shields.io/badge/JavaScript-C51F3A?style=for-the-badge&logo=javascript&logoColor=white"/>
 <img src="https://img.shields.io/badge/TypeScript-C51F3A?style=for-the-badge&logo=typescript&logoColor=white"/>
 <img src="https://img.shields.io/badge/C-C51F3A?style=for-the-badge&logo=c&logoColor=white"/>
-<img src="https://img.shields.io/badge/C++-C51F3A?style=for-the-badge&logo=cplusplus&logoColor=white"/>
+<img src="https://img.shields.io/badge/C%2B%2B-C51F3A?style=for-the-badge&logo=cplusplus&logoColor=white"/>
+<img src="https://img.shields.io/badge/C%23-C51F3A?style=for-the-badge&logo=csharp&logoColor=white"/>
+<img src="https://img.shields.io/badge/Java-C51F3A?style=for-the-badge&logo=openjdk&logoColor=white"/>
 <img src="https://img.shields.io/badge/Bash-C51F3A?style=for-the-badge&logo=gnubash&logoColor=white"/>
+<img src="https://img.shields.io/badge/PowerShell-C51F3A?style=for-the-badge&logo=powershell&logoColor=white"/>
 </p>
 
 > ## Frontend
 <p align="center">
 <img src="https://img.shields.io/badge/React-C51F3A?style=for-the-badge&logo=react&logoColor=white"/>
 <img src="https://img.shields.io/badge/Next.js-C51F3A?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/React_Native-C51F3A?style=for-the-badge&logo=react&logoColor=white"/>
+<img src="https://img.shields.io/badge/Flutter-C51F3A?style=for-the-badge&logo=flutter&logoColor=white"/>
+<img src="https://img.shields.io/badge/Vite-C51F3A?style=for-the-badge&logo=vite&logoColor=white"/>
 <img src="https://img.shields.io/badge/Tailwind_CSS-C51F3A?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
 <img src="https://img.shields.io/badge/HTML5-C51F3A?style=for-the-badge&logo=html5&logoColor=white"/>
 <img src="https://img.shields.io/badge/CSS3-C51F3A?style=for-the-badge&logo=css3&logoColor=white"/>
-<img src="https://img.shields.io/badge/Flutter-C51F3A?style=for-the-badge&logo=flutter&logoColor=white"/>
+<img src="https://img.shields.io/badge/Framer-C51F3A?style=for-the-badge&logo=framer&logoColor=white"/>
 </p>
 
-> ## Backend
+> ## Backend & Cloud
 <p align="center">
 <img src="https://img.shields.io/badge/FastAPI-C51F3A?style=for-the-badge&logo=fastapi&logoColor=white"/>
+<img src="https://img.shields.io/badge/Flask-C51F3A?style=for-the-badge&logo=flask&logoColor=white"/>
 <img src="https://img.shields.io/badge/Node.js-C51F3A?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/Firebase-C51F3A?style=for-the-badge&logo=firebase&logoColor=white"/>
+<img src="https://img.shields.io/badge/Supabase-C51F3A?style=for-the-badge&logo=supabase&logoColor=white"/>
 </p>
 
 > ## AI, ML & Computer Vision
@@ -89,29 +100,49 @@
 <img src="https://img.shields.io/badge/PyTorch-C51F3A?style=for-the-badge&logo=pytorch&logoColor=white"/>
 <img src="https://img.shields.io/badge/Keras-C51F3A?style=for-the-badge&logo=keras&logoColor=white"/>
 <img src="https://img.shields.io/badge/scikit--learn-C51F3A?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/XGBoost-C51F3A?style=for-the-badge&logoColor=white"/>
 <img src="https://img.shields.io/badge/OpenCV-C51F3A?style=for-the-badge&logo=opencv&logoColor=white"/>
 <img src="https://img.shields.io/badge/MediaPipe-C51F3A?style=for-the-badge&logo=google&logoColor=white"/>
-<img src="https://img.shields.io/badge/XGBoost-C51F3A?style=for-the-badge&logoColor=white"/>
 <img src="https://img.shields.io/badge/NumPy-C51F3A?style=for-the-badge&logo=numpy&logoColor=white"/>
 <img src="https://img.shields.io/badge/Pandas-C51F3A?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/Jupyter-C51F3A?style=for-the-badge&logo=jupyter&logoColor=white"/>
+<img src="https://img.shields.io/badge/SciPy-C51F3A?style=for-the-badge&logo=scipy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Matplotlib-C51F3A?style=for-the-badge&logo=plotly&logoColor=white"/>
+<img src="https://img.shields.io/badge/Plotly-C51F3A?style=for-the-badge&logo=plotly&logoColor=white"/>
 </p>
 
 > ## Database
 <p align="center">
 <img src="https://img.shields.io/badge/PostgreSQL-C51F3A?style=for-the-badge&logo=postgresql&logoColor=white"/>
 <img src="https://img.shields.io/badge/MySQL-C51F3A?style=for-the-badge&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQLite-C51F3A?style=for-the-badge&logo=sqlite&logoColor=white"/>
 <img src="https://img.shields.io/badge/MongoDB-C51F3A?style=for-the-badge&logo=mongodb&logoColor=white"/>
 </p>
 
-> ## Tools & Deployment
+> ## Tools, Testing & DevOps
 <p align="center">
 <img src="https://img.shields.io/badge/Git-C51F3A?style=for-the-badge&logo=git&logoColor=white"/>
 <img src="https://img.shields.io/badge/GitHub-C51F3A?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/VS_Code-C51F3A?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-<img src="https://img.shields.io/badge/Figma-C51F3A?style=for-the-badge&logo=figma&logoColor=white"/>
-<img src="https://img.shields.io/badge/Linux-C51F3A?style=for-the-badge&logo=linux&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitLab-C51F3A?style=for-the-badge&logo=gitlab&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub_Actions-C51F3A?style=for-the-badge&logo=githubactions&logoColor=white"/>
+<img src="https://img.shields.io/badge/Docker-C51F3A?style=for-the-badge&logo=docker&logoColor=white"/>
 <img src="https://img.shields.io/badge/Vercel-C51F3A?style=for-the-badge&logo=vercel&logoColor=white"/>
+<img src="https://img.shields.io/badge/Linux-C51F3A?style=for-the-badge&logo=linux&logoColor=white"/>
+<img src="https://img.shields.io/badge/Windows_Terminal-C51F3A?style=for-the-badge&logo=windows-terminal&logoColor=white"/>
+<img src="https://img.shields.io/badge/Vitest-C51F3A?style=for-the-badge&logo=vitest&logoColor=white"/>
+<img src="https://img.shields.io/badge/Selenium-C51F3A?style=for-the-badge&logo=selenium&logoColor=white"/>
+</p>
+
+> ## Design
+<p align="center">
+<img src="https://img.shields.io/badge/Figma-C51F3A?style=for-the-badge&logo=figma&logoColor=white"/>
+<img src="https://img.shields.io/badge/Adobe_Lightroom-C51F3A?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white"/>
+<img src="https://img.shields.io/badge/Adobe_Illustrator-C51F3A?style=for-the-badge&logo=adobe%20illustrator&logoColor=white"/>
+</p>
+
+> ## Hardware
+<p align="center">
+<img src="https://img.shields.io/badge/Raspberry_Pi-C51F3A?style=for-the-badge&logo=Raspberry-Pi&logoColor=white"/>
+<img src="https://img.shields.io/badge/NVIDIA-C51F3A?style=for-the-badge&logo=nVIDIA&logoColor=white"/>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=720D20&height=3&section=header" width="100%"/>
