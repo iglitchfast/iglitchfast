@@ -113,6 +113,7 @@
 ## 🌆 Contribution Skyline
 <div align="center">
   <img src="https://raw.githubusercontent.com/iglitchfast/iglitchfast/output/skyline-crimson.svg" alt="3D contribution skyline" width="100%" />
+  <img src="https://raw.githubusercontent.com/iglitchfast/iglitchfast/output/github-snake-dark.svg" width="100%" />
 </div>
 
 ### ✍️ Random Dev Quote
