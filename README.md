@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero.svg" width="100%" alt="Amal Kakkat banner"/>
+<img src="hero.svg" width="100%" alt="Amal Kakkat banner"/>
 
 <a href="https://github.com/iglitchfast"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=800&color=F04455&center=true&vCenter=true&width=860&height=50&lines=Software+Developer+%7C+AI%2FML+Enthusiast;Computer+Vision+%E2%80%A2+Product+Builder;Co-founder+%40+VICTIS+Ventures;Learning+Coordinator+%40+TinkerHub+SBCE;Don%27t+just+use+the+tool.+Understand+the+machine." alt="typing" /></a>
 
@@ -28,7 +28,7 @@
 
 </div>
 
-<img src="./assets/divider.svg" width="100%" alt="divider"/>
+<img src="divider.svg" width="100%" alt="divider"/>
 
 ## 🖥️ `$ whoami`
 
