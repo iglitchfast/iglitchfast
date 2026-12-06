@@ -1,4 +1,4 @@
-name: Generate Snake Animation
+name: Generate Profile Animations
 
 on:
   schedule:
@@ -15,13 +15,48 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      - uses: actions/checkout@v4
+
+      # 1) Crimson snake (optional, kept in case you still want it)
       - uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-snake.svg
-            dist/github-snake-dark.svg?palette=github-dark
+            dist/github-snake.svg?color_snake=F04455&color_dots=161b22,4a0a15,720D20,C51F3A,F04455
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=F04455&color_dots=161b22,4a0a15,720D20,C51F3A,F04455
 
+      # 2) Crimson 3D contribution skyline (the new main attraction)
+      - name: Write skyline settings
+        run: |
+          mkdir -p conf
+          cat > conf/skyline.json << 'EOF'
+          [
+            {
+              "type": "normal",
+              "fileName": "skyline-crimson.svg",
+              "backgroundColor": "#080708",
+              "foregroundColor": "#F2EDEF",
+              "strongColor": "#F04455",
+              "weakColor": "#9a8f94",
+              "radarColor": "#C51F3A",
+              "growingAnimation": true,
+              "contribColors": ["#1a0a0f", "#4a0a15", "#720D20", "#C51F3A", "#F04455"]
+            }
+          ]
+          EOF
+
+      - uses: yoshi389111/github-profile-3d-contrib@0.7.1
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+          SETTING_JSON: conf/skyline.json
+
+      - name: Collect outputs
+        run: |
+          mkdir -p dist
+          cp profile-3d-contrib/skyline-crimson.svg dist/
+
+      # 3) Publish everything to the "output" branch
       - uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
