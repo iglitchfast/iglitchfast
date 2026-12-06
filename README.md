@@ -110,6 +110,11 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=C51F3A&height=3&section=header" width="100%"/>
 
+## 🌆 Contribution Skyline
+<div align="center">
+  <img src="https://raw.githubusercontent.com/iglitchfast/iglitchfast/output/skyline-crimson.svg" alt="3D contribution skyline" width="100%" />
+</div>
+
 ### ✍️ Random Dev Quote
 <div align="center">
 <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" />
